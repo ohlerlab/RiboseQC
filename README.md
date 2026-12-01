@@ -48,4 +48,13 @@ calviello.l.bio@gmail.com, dominique.sydow@posteo.de (analysis and data visualiz
 
 Enjoy!
 
+## de.NBI Service
+
+<img src="img/denbi-logo-color.svg" alt="de.NBI logo" width="300">
+
+This is an approved de.NBI service.
+
+### License
+GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007
+
 
